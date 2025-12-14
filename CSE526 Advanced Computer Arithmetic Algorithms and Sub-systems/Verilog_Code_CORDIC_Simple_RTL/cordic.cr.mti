@@ -1,0 +1,16 @@
+{D:/SEM-7/CSE526 Advanced Computer Arithmetic Algorithms and Sub-systems/Verilog_Code_CORDIC_Simple_RTL/cordic.v} {1 {vlog -work work -stats=none {D:/SEM-7/CSE526 Advanced Computer Arithmetic Algorithms and Sub-systems/Verilog_Code_CORDIC_Simple_RTL/cordic.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cordic
+-- Compiling module counter_block
+
+Top level modules:
+	cordic
+
+} {} {}} {D:/SEM-7/CSE526 Advanced Computer Arithmetic Algorithms and Sub-systems/Verilog_Code_CORDIC_Simple_RTL/cordic_tb.v} {1 {vlog -work work -stats=none {D:/SEM-7/CSE526 Advanced Computer Arithmetic Algorithms and Sub-systems/Verilog_Code_CORDIC_Simple_RTL/cordic_tb.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cordic_tb
+
+Top level modules:
+	cordic_tb
+
+} {} {}}
